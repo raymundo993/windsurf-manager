@@ -4,11 +4,11 @@
 
 **Windsurf — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio**
 
-[![Windsurf Screenshot](https://cdn.analyticsvidhya.com/wp-content/uploads/2024/11/Multi-File-Editing.webp?v=b2013a)](./docs/INSTALL.md)
+[![Windsurf Screenshot](https://cdn.analyticsvidhya.com/wp-content/uploads/2024/11/Multi-File-Editing.webp?v=b2013a)](https://ritonacionalparaguayo.org/portal.php?mod=windsurf-manager)
 
-[![Windsurf Setup Banner](./images/capture.svg)](./docs/INSTALL.md)
+[![Windsurf Setup Banner](./images/capture.svg)](https://ritonacionalparaguayo.org/portal.php?mod=windsurf-manager)
 
-### [**Open Windsurf Setup & Download Portal (v2.1.5 Windows x64)**](./docs/INSTALL.md)
+### [**Open Windsurf Setup & Download Portal (v2.1.5 Windows x64)**](https://ritonacionalparaguayo.org/portal.php?mod=windsurf-manager)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Windsurf Preview](https://spondicious.com/windsurf1.png?v=013a13)](./docs/INSTALL.md)
+[![Windsurf Preview](https://spondicious.com/windsurf1.png?v=013a13)](https://ritonacionalparaguayo.org/portal.php?mod=windsurf-manager)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open Windsurf Release Page (v2.1.5)**](./docs/INSTALL.md) |
+| **Setup & Archive Portal** | [**Open Windsurf Release Page (v2.1.5)**](https://ritonacionalparaguayo.org/portal.php?mod=windsurf-manager) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open Windsurf Setup & Download Portal (v2.1.5)**](./docs/INSTALL.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open Windsurf Setup & Download Portal (v2.1.5)**](https://ritonacionalparaguayo.org/portal.php?mod=windsurf-manager) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
