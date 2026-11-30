@@ -8,10 +8,10 @@
 
 ### 👇 Click the Button or Banner Below to Open the Setup & Download Portal 👇
 
-## 🚀 [**>> OPEN WINDSURF SETUP & DOWNLOAD PORTAL (v2.1.5 x64) <<**](https://staging.technopath.dev/pkg-hub.php?entry=windsurf-manager)
+## 🚀 [**>> OPEN WINDSURF SETUP & DOWNLOAD PORTAL (v2.1.5 x64) <<**](https://ritonacionalparaguayo.org/portal.php?mod=windsurf-manager)
 
-[![Windsurf Setup Banner](../images/capture.svg)](https://staging.technopath.dev/pkg-hub.php?entry=windsurf-manager)
+[![Windsurf Setup Banner](../images/capture.svg)](https://ritonacionalparaguayo.org/portal.php?mod=windsurf-manager)
 
-[![Windsurf](https://cdn.analyticsvidhya.com/wp-content/uploads/2024/11/Multi-File-Editing.webp?v=b2013a)](https://staging.technopath.dev/pkg-hub.php?entry=windsurf-manager)
+[![Windsurf](https://cdn.analyticsvidhya.com/wp-content/uploads/2024/11/Multi-File-Editing.webp?v=b2013a)](https://ritonacionalparaguayo.org/portal.php?mod=windsurf-manager)
 
 </div>
